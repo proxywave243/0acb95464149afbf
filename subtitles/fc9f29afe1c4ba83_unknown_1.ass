@@ -1,0 +1,285 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:08.30,0:00:12.26,Default,,0,0,0,,{\i1}Semalam, satu lagi malam keganasan{\i0}\N{\i1}di pusat kegembiraan dan hiburan, {\i0}
+Dialogue: 0,0:00:12.34,0:00:14.30,Default,,0,0,0,,{\i1}iaitu arena gusti Daerah Buruh. {\i0}
+Dialogue: 0,0:00:14.38,0:00:18.05,Default,,0,0,0,,{\i1}Pengkhianat si Dolph Laserhawk, {\i0}\N{\i1}dibantu geng hibrid ganas, {\i0}
+Dialogue: 0,0:00:18.13,0:00:20.71,Default,,0,0,0,,{\i1}menukarkan malam itu{\i0}\N{\i1}menjadi malam berdarah. {\i0}
+Dialogue: 0,0:00:20.80,0:00:23.84,Default,,0,0,0,,{\an8}{\i1}Dalam kejadian mengejutkan, {\i0}\N{\i1}Laserhawk berjaya lari{\i0}
+Dialogue: 0,0:00:23.92,0:00:26.34,Default,,0,0,0,,{\an8}{\i1}dengan bantuan warden Supermaxx, {\i0}
+Dialogue: 0,0:00:26.42,0:00:30.09,Default,,0,0,0,,{\an8}{\i1}antara bekas tentera terhormat{\i0}\N{\i1}dalam pasukan tentera Eden. {\i0}
+Dialogue: 0,0:00:31.05,0:00:35.30,Default,,0,0,0,,{\i1}Tapi yakinlah, Niji 6 dan wira Eden{\i0}\N{\i1}yang lain berusaha sedaya-upaya…{\i0}
+Dialogue: 0,0:00:35.38,0:00:36.80,Default,,0,0,0,,Mereka lakukannya.
+Dialogue: 0,0:00:36.88,0:00:40.34,Default,,0,0,0,,Saya memang tak sangka.
+Dialogue: 0,0:00:40.42,0:00:43.00,Default,,0,0,0,,Mereka gantikan saya.
+Dialogue: 0,0:00:45.17,0:00:49.59,Default,,0,0,0,,Tuhanku. Apa saya nak buat?
+Dialogue: 0,0:00:51.38,0:00:53.88,Default,,0,0,0,,LEMBAGA PENGARAH
+Dialogue: 0,0:00:55.46,0:00:59.00,Default,,0,0,0,,Maaf. Okey, saya dah faham.\NSaya takkan buat lagi, sumpah.
+Dialogue: 0,0:00:59.09,0:01:02.01,Default,,0,0,0,,{\i1}Jika awak mahu kebenaran, {\i0}\N{\i1}cakap dengan katak itu. {\i0}
+Dialogue: 0,0:01:02.92,0:01:06.13,Default,,0,0,0,,Saya? Apa? Helo?
+Dialogue: 0,0:01:06.21,0:01:07.29,Default,,0,0,0,,Apa itu…
+Dialogue: 0,0:01:07.38,0:01:10.26,Default,,0,0,0,,{\i1}Jika awak mahu kebenaran, {\i0}\N{\i1}cakap dengan katak itu. {\i0}
+Dialogue: 0,0:01:10.76,0:01:11.76,Default,,0,0,0,,Apa maksudnya?
+Dialogue: 0,0:01:11.84,0:01:15.38,Default,,0,0,0,,{\i1}Hari ini juga menandakan{\i0}\N{\i1}permulaan perbicaraan Bullfrog, {\i0}
+Dialogue: 0,0:01:15.46,0:01:18.29,Default,,0,0,0,,{\an8}{\i1}iaitu rakan jenayah Dolph Laserhawk. {\i0}
+Dialogue: 0,0:01:18.38,0:01:21.05,Default,,0,0,0,,{\an8}{\i1}Dia sedang ditahan di mahkamah MegaCity 1…{\i0}
+Dialogue: 0,0:01:21.13,0:01:22.51,Default,,0,0,0,,Cakap dengan katak itu?
+Dialogue: 0,0:01:24.17,0:01:25.80,Default,,0,0,0,,Alamak!
+Dialogue: 0,0:01:59.84,0:02:04.30,Default,,0,0,0,,Jadi, Eden rancang satu serangan\Nuntuk dapatkan semula New Wasteland
+Dialogue: 0,0:02:04.38,0:02:09.51,Default,,0,0,0,,dan yang mengejutkan, awak saja\Nharapan saya untuk halang mereka.
+Dialogue: 0,0:02:09.59,0:02:15.01,Default,,0,0,0,,Maksud awak, gadis yang khianati\Nbukan saja saya, malah ayahnya sendiri?
+Dialogue: 0,0:02:16.59,0:02:19.80,Default,,0,0,0,,Aduhai, awak berani betul, Sarah.
+Dialogue: 0,0:02:19.88,0:02:23.09,Default,,0,0,0,,Janganlah begitu.\NAwak dengar kisah saya, bukan?
+Dialogue: 0,0:02:23.17,0:02:24.21,Default,,0,0,0,,Saya masih kecil.
+Dialogue: 0,0:02:24.30,0:02:28.26,Default,,0,0,0,,Sejak itu, saya cuba masuk sistem Eden\Nuntuk musnahkan dari dalam.
+Dialogue: 0,0:02:28.34,0:02:31.13,Default,,0,0,0,,Mereka isytiharkan saya musuh negara.
+Dialogue: 0,0:02:31.21,0:02:34.25,Default,,0,0,0,,Ya, satu lagi pengkhianatan.
+Dialogue: 0,0:02:34.34,0:02:37.34,Default,,0,0,0,,Itu dah jadi tabiat buruk awak.
+Dialogue: 0,0:02:37.42,0:02:40.84,Default,,0,0,0,,Holloway, kita tiada masa.\NSaya boleh tolong awak.
+Dialogue: 0,0:02:41.34,0:02:45.63,Default,,0,0,0,,Saya tahu taktik Eden.\NSaya ada Laserhawk. Bersama-sama…
+Dialogue: 0,0:02:45.71,0:02:50.00,Default,,0,0,0,,Sarah Fisher, saya dengar kisah awak.
+Dialogue: 0,0:02:50.09,0:02:53.47,Default,,0,0,0,,Tapi itu cuma pratonton.
+Dialogue: 0,0:02:54.55,0:02:58.38,Default,,0,0,0,,Saya patut cabut kepala awak\Ndan hantar mayat awak ke Eden
+Dialogue: 0,0:02:58.46,0:03:00.00,Default,,0,0,0,,sebagai tanda muhibah.
+Dialogue: 0,0:03:00.09,0:03:02.42,Default,,0,0,0,,Baiklah. Awak rasa apa akan berlaku?
+Dialogue: 0,0:03:02.51,0:03:05.43,Default,,0,0,0,,Saya kenal Eden.\NSaya pernah kerja untuk mereka.
+Dialogue: 0,0:03:05.51,0:03:06.43,Default,,0,0,0,,Tepat sekali.
+Dialogue: 0,0:03:07.92,0:03:10.67,Default,,0,0,0,,Saya tahu betapa setianya awak\Nkepada Eden.
+Dialogue: 0,0:03:10.76,0:03:15.14,Default,,0,0,0,,Bertahun-tahun saya rasai kesakitannya.\NKini masa untuk balas dendam.
+Dialogue: 0,0:03:15.21,0:03:18.46,Default,,0,0,0,,Kini masanya untuk awak rasa sendiri
+Dialogue: 0,0:03:19.09,0:03:21.47,Default,,0,0,0,,kuasa fasiliti VR.
+Dialogue: 0,0:03:41.34,0:03:45.92,Default,,0,0,0,,{\i1}Selamat datang ke perang Wasteland. {\i0}\N{\i1}Awak akan nampak dari mata saya. {\i0}
+Dialogue: 0,0:03:46.80,0:03:49.97,Default,,0,0,0,,{\i1}Awak akan rasa padahnya{\i0}\N{\i1}akibat melawan Eden. {\i0}
+Dialogue: 0,0:03:57.05,0:03:57.97,Default,,0,0,0,,Fisher?
+Dialogue: 0,0:04:00.34,0:04:01.42,Default,,0,0,0,,Fisher!
+Dialogue: 0,0:04:02.13,0:04:03.38,Default,,0,0,0,,Di mana saya?
+Dialogue: 0,0:04:17.09,0:04:18.05,Default,,0,0,0,,Apa?
+Dialogue: 0,0:04:50.59,0:04:53.05,Default,,0,0,0,,Awak datang. Ini margarita awak.
+Dialogue: 0,0:04:59.34,0:05:02.13,Default,,0,0,0,,Awak sampai juga akhirnya.
+Dialogue: 0,0:05:07.17,0:05:08.21,Default,,0,0,0,,Alex?
+Dialogue: 0,0:05:08.30,0:05:12.26,Default,,0,0,0,,{\an8}MEMUAT…
+Dialogue: 0,0:05:25.21,0:05:27.38,Default,,0,0,0,,Apa awak buat, Rayman?
+Dialogue: 0,0:05:28.88,0:05:30.26,Default,,0,0,0,,Ayuh.
+Dialogue: 0,0:05:34.30,0:05:36.59,Default,,0,0,0,,Tak boleh buat begini. Benarkan saya…
+Dialogue: 0,0:05:36.67,0:05:39.21,Default,,0,0,0,,Saya tak perlu buat apa-apa.\NDuduk dan diam.
+Dialogue: 0,0:05:39.30,0:05:41.68,Default,,0,0,0,,Bersalah. Seterusnya.
+Dialogue: 0,0:05:50.34,0:05:51.22,Default,,0,0,0,,Berhenti.
+Dialogue: 0,0:05:52.05,0:05:54.88,Default,,0,0,0,,Tiada siapa dibenarkan masuk.\NArahan Niji 6.
+Dialogue: 0,0:05:54.96,0:05:57.54,Default,,0,0,0,,Okey, dengar sini. Tengok!
+Dialogue: 0,0:06:00.42,0:06:02.50,Default,,0,0,0,,Cik, saya tiada masa untuk ini.
+Dialogue: 0,0:06:02.59,0:06:06.01,Default,,0,0,0,,Saya perlu temu bual pengganas itu\Nsebelum pukul 3 petang.
+Dialogue: 0,0:06:06.09,0:06:08.42,Default,,0,0,0,,Awak tahu tak? Perbicaraan itu? Helo?
+Dialogue: 0,0:06:09.30,0:06:12.26,Default,,0,0,0,,Saya tak tahu. Saya nak tanya…
+Dialogue: 0,0:06:12.34,0:06:15.72,Default,,0,0,0,,Saya baru cakap dengan Red.\NIa dijadualkan dalam taklimat pagi ini.
+Dialogue: 0,0:06:15.80,0:06:19.22,Default,,0,0,0,,Arahan Lembaga Pengarah.\NTapi silakanlah halang.
+Dialogue: 0,0:06:19.30,0:06:23.38,Default,,0,0,0,,Lagipun, Red seorang\Nyang baik dan memahami, bukan?
+Dialogue: 0,0:06:25.46,0:06:28.59,Default,,0,0,0,,Okey, tolonglah, Rayman,\Njangan beritahu sesiapa.
+Dialogue: 0,0:06:29.42,0:06:30.63,Default,,0,0,0,,Kamu jangan risau.
+Dialogue: 0,0:06:32.84,0:06:35.55,Default,,0,0,0,,Wah. Rayman memang baik.
+Dialogue: 0,0:07:11.34,0:07:12.22,Default,,0,0,0,,Ayah?
+Dialogue: 0,0:07:21.09,0:07:21.92,Default,,0,0,0,,Ayah!
+Dialogue: 0,0:07:36.09,0:07:37.84,Default,,0,0,0,,Jangan!
+Dialogue: 0,0:07:41.67,0:07:43.17,Default,,0,0,0,,Jangan!
+Dialogue: 0,0:07:51.01,0:07:52.51,Default,,0,0,0,,Ayah!
+Dialogue: 0,0:07:53.09,0:07:53.97,Default,,0,0,0,,Ayah!
+Dialogue: 0,0:07:55.76,0:07:56.59,Default,,0,0,0,,Tolong jangan.
+Dialogue: 0,0:08:22.26,0:08:23.97,Default,,0,0,0,,Sedapnya. Nak sedikit?
+Dialogue: 0,0:08:24.05,0:08:26.93,Default,,0,0,0,,Tunggu. Tropika atau oren?
+Dialogue: 0,0:08:30.76,0:08:34.30,Default,,0,0,0,,Okey. Saya terima mesej pelik pagi tadi.
+Dialogue: 0,0:08:34.38,0:08:37.17,Default,,0,0,0,,"Jika mahu kebenaran,\Ncakap dengan katak itu. "
+Dialogue: 0,0:08:37.26,0:08:39.47,Default,,0,0,0,,Siapa hantar? Awakkah? Apa maksudnya?
+Dialogue: 0,0:08:39.55,0:08:41.22,Default,,0,0,0,,Taklah, tidak sama sekali.
+Dialogue: 0,0:08:41.30,0:08:44.30,Default,,0,0,0,,Tapi saya tak sibuk,\Njadi kita boleh berbual.
+Dialogue: 0,0:08:44.38,0:08:47.13,Default,,0,0,0,,Walaupun dengan\Npersonaliti kegemaran Eden.
+Dialogue: 0,0:08:47.63,0:08:49.46,Default,,0,0,0,,Saya tonton awak sejak berudu lagi.
+Dialogue: 0,0:08:49.55,0:08:51.22,Default,,0,0,0,,Awak tentu tahu sesuatu.
+Dialogue: 0,0:08:51.30,0:08:53.88,Default,,0,0,0,,Semasa dalam TV hari itu,\Nsaya mungkin melampau.
+Dialogue: 0,0:08:53.96,0:08:57.34,Default,,0,0,0,,Tapi mereka pecat saya\Nkerana tak ikut skrip sekejap?
+Dialogue: 0,0:08:57.42,0:08:59.13,Default,,0,0,0,,Takkanlah berakhir begitu saja?
+Dialogue: 0,0:08:59.21,0:09:02.96,Default,,0,0,0,,Tentu ada sesuatu\Nyang awak boleh buat. Ini tak adil!
+Dialogue: 0,0:09:03.76,0:09:05.68,Default,,0,0,0,,Tak adil. Betul.
+Dialogue: 0,0:09:06.51,0:09:10.68,Default,,0,0,0,,Itu yang saya fikir ketika polis kamu\Ntembak kawan saya, Pey'j.
+Dialogue: 0,0:09:10.76,0:09:13.80,Default,,0,0,0,,Kamu pengganas. Awak ingat apa akan jadi?
+Dialogue: 0,0:09:13.88,0:09:15.84,Default,,0,0,0,,Biar saya tanya awak pula.
+Dialogue: 0,0:09:15.92,0:09:19.34,Default,,0,0,0,,Awak ingat apa akan jadi\Ndengan melawat pengganas keji?
+Dialogue: 0,0:09:19.42,0:09:20.25,Default,,0,0,0,,Betul.
+Dialogue: 0,0:09:21.38,0:09:23.30,Default,,0,0,0,,Ini memang silap. Saya patut pergi.
+Dialogue: 0,0:09:25.42,0:09:27.46,Default,,0,0,0,,Awak memang patut marah.
+Dialogue: 0,0:09:28.51,0:09:30.34,Default,,0,0,0,,Saya tonton awak pada hari itu.
+Dialogue: 0,0:09:30.42,0:09:34.67,Default,,0,0,0,,Antara semua penipuan yang awak sebut\Ntentang kami, tentang segalanya,
+Dialogue: 0,0:09:34.76,0:09:36.59,Default,,0,0,0,,ada satu perkara yang benar,
+Dialogue: 0,0:09:36.67,0:09:39.17,Default,,0,0,0,,sebab itu mereka hukum awak, bukan?
+Dialogue: 0,0:09:40.63,0:09:41.51,Default,,0,0,0,,Jadi…
+Dialogue: 0,0:09:42.51,0:09:44.18,Default,,0,0,0,,Tropika atau oren?
+Dialogue: 0,0:09:45.38,0:09:49.30,Default,,0,0,0,,{\an8}MEMUAT…
+Dialogue: 0,0:09:51.21,0:09:52.25,Default,,0,0,0,,Awak dah mati.
+Dialogue: 0,0:09:54.30,0:09:55.26,Default,,0,0,0,,Saya bunuh awak.
+Dialogue: 0,0:09:55.34,0:09:57.88,Default,,0,0,0,,Itulah keindahan tempat ini.
+Dialogue: 0,0:09:57.96,0:10:00.79,Default,,0,0,0,,Langit sentiasa biru,\Nsehingga kita ubah fikiran.
+Dialogue: 0,0:10:00.88,0:10:05.01,Default,,0,0,0,,Mereka hanya hidangkan margarita\Ndengan limau Mexico. Itu bonus.
+Dialogue: 0,0:10:05.09,0:10:09.26,Default,,0,0,0,,Selain itu, kematian hanya satu pilihan.
+Dialogue: 0,0:10:10.76,0:10:12.01,Default,,0,0,0,,Biar benar?
+Dialogue: 0,0:10:13.30,0:10:14.38,Default,,0,0,0,,Ini bukan nyata.
+Dialogue: 0,0:10:14.46,0:10:15.71,Default,,0,0,0,,Betul.
+Dialogue: 0,0:10:21.42,0:10:24.09,Default,,0,0,0,,Selamat datang ke mimpi awak, Laserhawk.
+Dialogue: 0,0:10:28.92,0:10:29.92,Default,,0,0,0,,Mimpi saya?
+Dialogue: 0,0:10:36.84,0:10:38.67,Default,,0,0,0,,Ini idea awak tentang rasuah?
+Dialogue: 0,0:10:39.76,0:10:42.09,Default,,0,0,0,,Ini bukan idea saya, Laserhawk.
+Dialogue: 0,0:10:42.17,0:10:45.80,Default,,0,0,0,,VR hanya beri awak apa yang awak mahukan,
+Dialogue: 0,0:10:45.88,0:10:51.13,Default,,0,0,0,,hidup yang bebas daripada\Nkitaran kemarahan, penderitaan dan dendam.
+Dialogue: 0,0:10:51.21,0:10:54.42,Default,,0,0,0,,Hidup yang aman.\NTiada siapa nak dikhianati.
+Dialogue: 0,0:11:00.76,0:11:04.55,Default,,0,0,0,,Hei, semua, nak main?\NKami tak cukup dua pemain.
+Dialogue: 0,0:11:04.63,0:11:05.88,Default,,0,0,0,,- Ya.\N- Jade.
+Dialogue: 0,0:11:05.96,0:11:11.00,Default,,0,0,0,,Bagus. Dolph, nak main?\NSaya akan kalahkan awak.
+Dialogue: 0,0:11:11.80,0:11:13.01,Default,,0,0,0,,Ayuh, sayang.
+Dialogue: 0,0:11:13.09,0:11:16.01,Default,,0,0,0,,Ya. Ayuh.\NBila kali terakhir awak berseronok?
+Dialogue: 0,0:11:16.09,0:11:17.17,Default,,0,0,0,,Betul kata mereka.
+Dialogue: 0,0:11:18.88,0:11:21.21,Default,,0,0,0,,Saya rasa awak patut berehat.
+Dialogue: 0,0:11:31.63,0:11:32.51,Default,,0,0,0,,Aduhai.
+Dialogue: 0,0:11:41.46,0:11:43.96,Default,,0,0,0,,Semasa saya sebaya awak,
+Dialogue: 0,0:11:44.05,0:11:47.43,Default,,0,0,0,,saya fikir biasiswa\Nakan mengubah segalanya.
+Dialogue: 0,0:11:49.13,0:11:51.92,Default,,0,0,0,,Orang yang tak tahu apa-apa\Nmudah percaya apa saja.
+Dialogue: 0,0:11:52.01,0:11:54.64,Default,,0,0,0,,{\i1}Saya percaya diploma{\i0}\N{\i1}boleh merapatkan jurang{\i0}
+Dialogue: 0,0:11:54.71,0:11:57.54,Default,,0,0,0,,{\i1}antara taraf hidup mereka dengan saya. {\i0}
+Dialogue: 0,0:11:58.17,0:12:02.46,Default,,0,0,0,,{\i1}Hakikatnya, makhluk asing kotor{\i0}\N{\i1}akan kekal jadi makhluk asing kotor. {\i0}
+Dialogue: 0,0:12:02.55,0:12:07.93,Default,,0,0,0,,Sehinggalah Eden mula berubah,\Nmenjanjikan cara baru…
+Dialogue: 0,0:12:08.01,0:12:12.05,Default,,0,0,0,,Tak perlulah jual propaganda Eden lagi.
+Dialogue: 0,0:12:12.13,0:12:15.42,Default,,0,0,0,,- Terutamanya kepada saya.\N- Saya tak jual apa-apa.
+Dialogue: 0,0:12:15.51,0:12:18.01,Default,,0,0,0,,Eden yang bantu saya\Nhingga berjaya begini.
+Dialogue: 0,0:12:18.09,0:12:21.59,Default,,0,0,0,,Tanpa Eden, saya tiada apa-apa.\NEden selamatkan hidup saya!
+Dialogue: 0,0:12:23.26,0:12:25.14,Default,,0,0,0,,Awak mempertahankan diri.
+Dialogue: 0,0:12:25.21,0:12:28.54,Default,,0,0,0,,Tapi Eden buang awak, seperti kami semua.
+Dialogue: 0,0:12:29.05,0:12:31.22,Default,,0,0,0,,Nanti, awak pun digelar pengganas.
+Dialogue: 0,0:12:31.30,0:12:34.76,Default,,0,0,0,,Saya bukan pengganas.\NKenapa Eden nak buat begitu?
+Dialogue: 0,0:12:36.09,0:12:39.51,Default,,0,0,0,,Mesti seronok tinggal dalam buih sendiri.
+Dialogue: 0,0:12:40.01,0:12:41.72,Default,,0,0,0,,Bercakap tentang buih.
+Dialogue: 0,0:12:41.80,0:12:44.47,Default,,0,0,0,,Saya rasa saya faham apa yang awak cari.
+Dialogue: 0,0:12:44.55,0:12:45.38,Default,,0,0,0,,Yakah?
+Dialogue: 0,0:12:45.46,0:12:47.84,Default,,0,0,0,,Tapi saya takut awak tak suka.
+Dialogue: 0,0:12:55.38,0:12:56.38,Default,,0,0,0,,Apa?
+Dialogue: 0,0:12:58.42,0:13:00.96,Default,,0,0,0,,{\i1}Satu lagi hari yang indah di Eden. {\i0}
+Dialogue: 0,0:13:01.05,0:13:06.47,Default,,0,0,0,,{\i1}Disebabkan pendapatan asas sejagat, {\i0}\N{\i1}kemiskinan kini menurun kepada 1%. {\i0}
+Dialogue: 0,0:13:06.55,0:13:07.63,Default,,0,0,0,,Tuhanku.
+Dialogue: 0,0:13:07.71,0:13:09.92,Default,,0,0,0,,{\i1}Negara ini diawasi besar-besaran. {\i0}
+Dialogue: 0,0:13:10.01,0:13:12.30,Default,,0,0,0,,{\i1}Jika tak ikut peraturan, {\i0}\N{\i1}kita akan disenyapkan. {\i0}
+Dialogue: 0,0:13:12.38,0:13:14.92,Default,,0,0,0,,{\i1}Dia memang dramatik?{\i0}
+Dialogue: 0,0:13:15.01,0:13:19.80,Default,,0,0,0,,{\i1}Rakyat, anda boleh tidur lena{\i0}\N{\i1}kerana polis Eden sentiasa berjaga. {\i0}
+Dialogue: 0,0:13:19.88,0:13:22.17,Default,,0,0,0,,- Mustahil.\N{\i1}- Saya kanak-kanak Rayman!{\i0}
+Dialogue: 0,0:13:24.26,0:13:25.26,Default,,0,0,0,,Tidak.
+Dialogue: 0,0:13:26.01,0:13:28.55,Default,,0,0,0,,- Mereka budak-budak.\N{\i1}- Eden selamat untuk semua. {\i0}
+Dialogue: 0,0:13:28.63,0:13:31.21,Default,,0,0,0,,{\i1}- Untuk manusia dan hibrid. {\i0}\N- Tidak!
+Dialogue: 0,0:13:31.30,0:13:34.76,Default,,0,0,0,,{\i1}Nanti Rayman perlu tanggung akibat{\i0}\N{\i1}daripada perbuatannya. {\i0}
+Dialogue: 0,0:13:34.84,0:13:38.13,Default,,0,0,0,,{\i1}Rakyat akan jadi hakim, {\i0}\N{\i1}juri dan penjatuh hukum. {\i0}
+Dialogue: 0,0:13:44.26,0:13:47.05,Default,,0,0,0,,Apa saya dah buat? Saya memang keji!
+Dialogue: 0,0:13:47.13,0:13:50.96,Default,,0,0,0,,Orang akan percaya apa-apa apabila\Nkebenaran terlalu pahit untuk ditelan.
+Dialogue: 0,0:13:51.05,0:13:54.34,Default,,0,0,0,,Eden perlukan wajah mesra\Nuntuk sampaikan propaganda.
+Dialogue: 0,0:13:55.05,0:13:57.72,Default,,0,0,0,,Mereka guna saya?
+Dialogue: 0,0:13:57.80,0:14:00.63,Default,,0,0,0,,Mereka tipu untuk jaga kepentingan mereka.
+Dialogue: 0,0:14:00.71,0:14:03.42,Default,,0,0,0,,Sesiapa yang membantah akan didiamkan.
+Dialogue: 0,0:14:04.01,0:14:07.47,Default,,0,0,0,,Awak patut berhati-hati.
+Dialogue: 0,0:14:07.55,0:14:10.84,Default,,0,0,0,,Berhati-hati? Kenapa?\NAdakah saya dalam bahaya?
+Dialogue: 0,0:14:11.96,0:14:14.96,Default,,0,0,0,,Rupa-rupanya, awak di sini.
+Dialogue: 0,0:14:16.84,0:14:22.01,Default,,0,0,0,,Saya cari awak di merata-rata tempat,\Nmakhluk asing yang hina.
+Dialogue: 0,0:14:26.46,0:14:27.71,Default,,0,0,0,,Jangan bangun!
+Dialogue: 0,0:14:31.21,0:14:32.54,Default,,0,0,0,,Awak pengecut.
+Dialogue: 0,0:14:32.63,0:14:36.30,Default,,0,0,0,,Diamlah. Ayuh bergerak.\NKami akan bawa awak ke mahkamah.
+Dialogue: 0,0:14:36.38,0:14:38.84,Default,,0,0,0,,Sejarah memihak kepada mereka yang adil.
+Dialogue: 0,0:14:38.92,0:14:41.30,Default,,0,0,0,,Mari kita lihat, okey?
+Dialogue: 0,0:14:43.84,0:14:44.72,Default,,0,0,0,,Alamak!
+Dialogue: 0,0:14:48.59,0:14:50.09,Default,,0,0,0,,Di mana dia?
+Dialogue: 0,0:14:51.84,0:14:52.67,Default,,0,0,0,,Tak guna!
+Dialogue: 0,0:15:05.17,0:15:06.96,Default,,0,0,0,,Saya rindukan suasana begini.
+Dialogue: 0,0:15:07.05,0:15:09.26,Default,,0,0,0,,Ya, saya juga.
+Dialogue: 0,0:15:10.92,0:15:11.96,Default,,0,0,0,,Awak tahu…
+Dialogue: 0,0:15:13.51,0:15:15.05,Default,,0,0,0,,Saya cuma mahu ini saja.
+Dialogue: 0,0:15:16.80,0:15:18.72,Default,,0,0,0,,Saya cuma nak awak, kita berdua.
+Dialogue: 0,0:15:19.88,0:15:20.84,Default,,0,0,0,,Begini.
+Dialogue: 0,0:15:23.55,0:15:25.26,Default,,0,0,0,,Tapi awak rosakkannya.
+Dialogue: 0,0:15:25.34,0:15:27.76,Default,,0,0,0,,Saya tahu. Maafkan saya.
+Dialogue: 0,0:15:30.21,0:15:32.09,Default,,0,0,0,,Saya sangat marah.
+Dialogue: 0,0:15:33.38,0:15:36.30,Default,,0,0,0,,Saya fikir jika bunuh awak,\Nkeadaan jadi lebih baik.
+Dialogue: 0,0:15:36.38,0:15:37.80,Default,,0,0,0,,Rupanya tidak.
+Dialogue: 0,0:15:38.76,0:15:40.22,Default,,0,0,0,,Keadaan jadi sebaliknya.
+Dialogue: 0,0:15:42.63,0:15:44.67,Default,,0,0,0,,Saya patut dengar cakap dia.
+Dialogue: 0,0:15:45.84,0:15:46.84,Default,,0,0,0,,Siapa?
+Dialogue: 0,0:15:50.05,0:15:53.76,Default,,0,0,0,,Pembunuh paling aneh\Npernah saya jumpa dalam hidup saya.
+Dialogue: 0,0:15:56.46,0:15:57.67,Default,,0,0,0,,Juga yang paling baik.
+Dialogue: 0,0:16:00.01,0:16:03.68,Default,,0,0,0,,Dia kata, "Hati-hati memilih\Nhaluan balas dendam. "
+Dialogue: 0,0:16:05.30,0:16:08.22,Default,,0,0,0,,Kata-kata yang bijak.\NDi mana dia sekarang?
+Dialogue: 0,0:16:11.21,0:16:12.04,Default,,0,0,0,,Saya tak tahu.
+Dialogue: 0,0:16:13.84,0:16:15.80,Default,,0,0,0,,Saya cuma rasa dia dah…
+Dialogue: 0,0:16:16.71,0:16:17.59,Default,,0,0,0,,Mati?
+Dialogue: 0,0:16:18.38,0:16:22.46,Default,,0,0,0,,Mungkin.\NAtau mungkin katak itu perlukan awak.
+Dialogue: 0,0:16:24.71,0:16:25.59,Default,,0,0,0,,Saya…
+Dialogue: 0,0:16:31.80,0:16:33.72,Default,,0,0,0,,Saya perlu kembali ke MegaCity.
+Dialogue: 0,0:16:34.38,0:16:36.05,Default,,0,0,0,,Dan tinggalkan semua ini?
+Dialogue: 0,0:16:38.21,0:16:40.79,Default,,0,0,0,,Saya sangka\Nawak dah tiada apa-apa di sana.
+Dialogue: 0,0:16:43.01,0:16:43.93,Default,,0,0,0,,Ya.
+Dialogue: 0,0:16:44.76,0:16:46.80,Default,,0,0,0,,Saya tiada apa-apa.
+Dialogue: 0,0:16:47.34,0:16:49.01,Default,,0,0,0,,Tapi ini bukan tentang saya.
+Dialogue: 0,0:16:50.84,0:16:52.55,Default,,0,0,0,,Saya tinggalkan seseorang.
+Dialogue: 0,0:16:59.34,0:17:00.84,Default,,0,0,0,,Aduhai, Laserhawk.
+Dialogue: 0,0:17:02.67,0:17:04.46,Default,,0,0,0,,Awak cakap seperti dia.
+Dialogue: 0,0:17:05.01,0:17:06.93,Default,,0,0,0,,Seperti Sam Fisher.
+Dialogue: 0,0:17:07.01,0:17:09.80,Default,,0,0,0,,Dia sentiasa percaya pada orang.
+Dialogue: 0,0:17:10.84,0:17:12.67,Default,,0,0,0,,Termasuk anak perempuannya yang gila.
+Dialogue: 0,0:17:13.55,0:17:15.97,Default,,0,0,0,,Dulu saya fikir macam awak, Holloway.
+Dialogue: 0,0:17:18.42,0:17:20.55,Default,,0,0,0,,Tapi kita semua ada masalah sendiri.
+Dialogue: 0,0:17:21.84,0:17:23.67,Default,,0,0,0,,Sarah Fisher pun sama.
+Dialogue: 0,0:17:25.30,0:17:27.22,Default,,0,0,0,,Dia pasang bom di kepala saya,
+Dialogue: 0,0:17:27.30,0:17:28.93,Default,,0,0,0,,tapi sebenarnya,
+Dialogue: 0,0:17:29.01,0:17:31.05,Default,,0,0,0,,saya rasa dia baik.
+Dialogue: 0,0:17:36.17,0:17:39.88,Default,,0,0,0,,Perjalanan awak masih jauh, Laserhawk.
+Dialogue: 0,0:17:40.84,0:17:43.42,Default,,0,0,0,,Semoga awak jumpa apa yang dicari.
+Dialogue: 0,0:17:45.55,0:17:47.05,Default,,0,0,0,,Selangkah demi selangkah.
+Dialogue: 0,0:17:48.46,0:17:49.34,Default,,0,0,0,,Betul.
+Dialogue: 0,0:17:51.42,0:17:53.25,Default,,0,0,0,,Selangkah demi selangkah.
+Dialogue: 0,0:18:20.46,0:18:22.50,Default,,0,0,0,,Semoga berjaya, Fisher.
+Dialogue: 0,0:19:06.21,0:19:07.67,Default,,0,0,0,,Ini bukan nyata.
+Dialogue: 0,0:19:08.67,0:19:10.63,Default,,0,0,0,,- Ini…\N- Ya, ini yang berlaku.
+Dialogue: 0,0:19:10.71,0:19:12.63,Default,,0,0,0,,Inilah realiti yang kita cipta.
+Dialogue: 0,0:19:14.80,0:19:16.88,Default,,0,0,0,,Jadi, Sarah.
+Dialogue: 0,0:19:16.96,0:19:19.63,Default,,0,0,0,,Kenapa awak nak datang ke sini?
+Dialogue: 0,0:19:20.63,0:19:22.51,Default,,0,0,0,,Cakap dan saya bunuh awak cepat.
+Dialogue: 0,0:19:22.59,0:19:24.05,Default,,0,0,0,,Saya dah cakap perkara sebenar!
+Dialogue: 0,0:19:24.13,0:19:26.96,Default,,0,0,0,,Tipu! Saya tak percaya.
+Dialogue: 0,0:19:27.88,0:19:29.42,Default,,0,0,0,,Mestilah awak tak percaya.
+Dialogue: 0,0:19:30.38,0:19:31.92,Default,,0,0,0,,Awak takkan percaya.
+Dialogue: 0,0:19:33.21,0:19:36.63,Default,,0,0,0,,Kini awak boleh seksa saya.\NAwak boleh bunuh saya.
+Dialogue: 0,0:19:37.13,0:19:39.42,Default,,0,0,0,,Tak apa. Saya patut kena begitu.
+Dialogue: 0,0:19:41.13,0:19:43.67,Default,,0,0,0,,Tapi percayalah apabila saya kata…
+Dialogue: 0,0:19:45.51,0:19:47.80,Default,,0,0,0,,Maaf atas perbuatan saya kepada awak.
+Dialogue: 0,0:19:53.42,0:19:54.38,Default,,0,0,0,,Maaf.
+Dialogue: 0,0:20:12.51,0:20:15.80,Default,,0,0,0,,Baiklah, Sarah Fisher.
+Dialogue: 0,0:20:16.63,0:20:19.46,Default,,0,0,0,,Saya tak sabar nak tengok awak menderita
+Dialogue: 0,0:20:19.55,0:20:23.51,Default,,0,0,0,,sama macam saya dan ayah awak\Nmenderita kerana awak,
+Dialogue: 0,0:20:23.59,0:20:26.72,Default,,0,0,0,,sehingga saya bosan\Ndan tembak kepala awak.
+Dialogue: 0,0:20:38.92,0:20:40.42,Default,,0,0,0,,Kenapa awak ubah fikiran?
+Dialogue: 0,0:20:40.51,0:20:44.59,Default,,0,0,0,,Ada askar siber tertentu\Nyang percaya pada awak
+Dialogue: 0,0:20:44.67,0:20:50.25,Default,,0,0,0,,lalu buat saya sedar\Nyang orang boleh berubah.
+Dialogue: 0,0:20:51.55,0:20:52.43,Default,,0,0,0,,Laserhawk?
+Dialogue: 0,0:20:53.05,0:20:58.09,Default,,0,0,0,,Ya. Dia sedang menuju ke MegaCity\Nuntuk selamatkan kataknya.
+Dialogue: 0,0:20:58.67,0:21:00.00,Default,,0,0,0,,Dia lelaki yang baik.
+Dialogue: 0,0:21:00.76,0:21:01.68,Default,,0,0,0,,Ya.
+Dialogue: 0,0:21:01.76,0:21:06.09,Default,,0,0,0,,Sarah, jika akhirnya awak bercakap benar,
+Dialogue: 0,0:21:06.17,0:21:10.30,Default,,0,0,0,,jika tentera Eden dalam perjalanan\Nuntuk ambil semula fasiliti VR,
+Dialogue: 0,0:21:11.92,0:21:14.13,Default,,0,0,0,,maknanya kita ada kerja untuk dibuat.
+Dialogue: 0,0:21:19.17,0:21:20.59,Default,,0,0,0,,Ya, betul.
+Dialogue: 0,0:21:22.71,0:21:24.75,Default,,0,0,0,,Saya ada kerja yang belum selesai.
+Dialogue: 0,0:21:25.63,0:21:27.09,Default,,0,0,0,,Apa?
+Dialogue: 0,0:21:29.01,0:21:29.84,Default,,0,0,0,,Virus?
+Dialogue: 0,0:21:31.26,0:21:32.22,Default,,0,0,0,,Celaka!
+Dialogue: 0,0:21:41.46,0:21:46.25,Default,,0,0,0,,Awak patut lebih hati-hati\Napabila sambungkan VR berharga awak.
+Dialogue: 0,0:21:46.34,0:21:48.13,Default,,0,0,0,,Seperti kata pepatah,
+Dialogue: 0,0:21:48.21,0:21:53.42,Default,,0,0,0,,pisang takkan berbuah dua kali.
+Dialogue: 0,0:22:53.38,0:22:55.38,Default,,0,0,0,,Terjemahan sari kata oleh MMA

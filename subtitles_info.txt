@@ -1,0 +1,42 @@
+# Subtitles for [Toonworld4all] Captain Laserhawk A Blood Dragon Remix S01E01 1080p HEVC 10bit NF WEB-DL [Hindi-Eng] DD5.1 ESub
+
+Language: eng
+Title: English [SDH]
+Format: ass (ass)
+URL: https://user-images.lasyhost.tech/subtitles/abd83f2b00adf70047e50ed6ebb19841.ass
+Filename: 2653919b5a79028e_eng_0.ass
+
+--------------------------------------------------------------------------------
+
+Language: unknown
+Title: Bahasa Malaysia
+Format: ass (ass)
+URL: https://user-images.lasyhost.tech/subtitles/f85e199f8ce1f6722958be1609f99f6a.ass
+Filename: fc9f29afe1c4ba83_unknown_1.ass
+
+--------------------------------------------------------------------------------
+
+Language: hin
+Title: Hindi (Latin) [Forced]
+Format: ass (ass)
+URL: https://user-images.lasyhost.tech/subtitles/d14cfb6fe4cec98e03f21ff5cfa4abb1.ass
+Filename: c40ab49c97cb4cd7_hin_2.ass
+
+--------------------------------------------------------------------------------
+
+Language: jpn
+Title: 日本語
+Format: ass (ass)
+URL: https://user-images.lasyhost.tech/subtitles/32dc8e624138b5fcd0513779641de6a7.ass
+Filename: f2dd84ab39ffc713_jpn_3.ass
+
+--------------------------------------------------------------------------------
+
+Language: jpn
+Title: 日本語 [Forced]
+Format: ass (ass)
+URL: https://user-images.lasyhost.tech/subtitles/03dfb49810aa173cba21cb667a7eb72a.ass
+Filename: d4a7f8fa8be5b7fb_jpn_4.ass
+
+--------------------------------------------------------------------------------
+

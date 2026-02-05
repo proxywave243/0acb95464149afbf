@@ -1,0 +1,376 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:06.01,0:00:08.30,Default,,0,0,0,,[lounge music playing]
+Dialogue: 0,0:00:08.38,0:00:10.26,Default,,0,0,0,,[Rayman on TV] {\i1}Another night{\i0}\N{\i1}of terror yesterday{\i0}
+Dialogue: 0,0:00:10.34,0:00:14.30,Default,,0,0,0,,{\i1}in our temple of joy and entertainment, {\i0}\N{\i1}the Labor District's wrestling arena. {\i0}
+Dialogue: 0,0:00:14.38,0:00:18.01,Default,,0,0,0,,{\i1}Traitor Dolph Laserhawk, {\i0}\N{\i1}aided by violent hybrid gangs, {\i0}
+Dialogue: 0,0:00:18.09,0:00:20.72,Default,,0,0,0,,{\i1}turned the night into a bloodbath. {\i0}
+Dialogue: 0,0:00:20.80,0:00:22.51,Default,,0,0,0,,{\an8}{\i1}In a shocking turn of events, {\i0}
+Dialogue: 0,0:00:22.59,0:00:26.30,Default,,0,0,0,,{\an8}{\i1}Laserhawk managed to escape with the help{\i0}\N{\i1}of the Warden of the Supermaxx, {\i0}
+Dialogue: 0,0:00:26.38,0:00:29.96,Default,,0,0,0,,{\an8}{\i1}formerly one of the most respected members{\i0}\N{\i1}of Eden's armed forces. {\i0}
+Dialogue: 0,0:00:30.05,0:00:31.05,Default,,0,0,0,,[Rayman snorting]
+Dialogue: 0,0:00:31.13,0:00:35.21,Default,,0,0,0,,[Rayman on TV] {\i1}But rest assured, {\i0}\N{\i1}the Niji 6 and the rest of Eden's heroes…{\i0}
+Dialogue: 0,0:00:35.30,0:00:36.30,Default,,0,0,0,,They did it.
+Dialogue: 0,0:00:36.88,0:00:39.96,Default,,0,0,0,,I can't believe these motherfuckers.
+Dialogue: 0,0:00:40.46,0:00:43.59,Default,,0,0,0,,They… they replaced me.
+Dialogue: 0,0:00:44.26,0:00:45.34,Default,,0,0,0,,[sobbing]
+Dialogue: 0,0:00:45.42,0:00:49.25,Default,,0,0,0,,Oh my God!\NWhat am I gonna do? What am I gonna--
+Dialogue: 0,0:00:49.34,0:00:50.84,Default,,0,0,0,,[static on TV]
+Dialogue: 0,0:00:50.92,0:00:53.88,Default,,0,0,0,,[ominous music playing]
+Dialogue: 0,0:00:54.80,0:00:56.38,Default,,0,0,0,,[whimpers] I'm-- I'm sorry.
+Dialogue: 0,0:00:56.46,0:00:59.04,Default,,0,0,0,,Okay? I get it now.\NI won't do it again, I swear.
+Dialogue: 0,0:00:59.13,0:01:02.13,Default,,0,0,0,,[Board of Directors]\N{\i1}If you want the truth, talk to the frog. {\i0}
+Dialogue: 0,0:01:02.92,0:01:03.96,Default,,0,0,0,,{\an8}I… Uh…
+Dialogue: 0,0:01:04.46,0:01:06.13,Default,,0,0,0,,{\an8}What? Hello?
+Dialogue: 0,0:01:06.21,0:01:07.29,Default,,0,0,0,,What is…
+Dialogue: 0,0:01:07.38,0:01:10.67,Default,,0,0,0,,[Board of Directors]\N{\i1}If you want the truth, talk to the frog. {\i0}
+Dialogue: 0,0:01:10.76,0:01:11.76,Default,,0,0,0,,What does that mean?
+Dialogue: 0,0:01:11.84,0:01:15.59,Default,,0,0,0,,{\i1}Today also marks the beginning{\i0}\N{\i1}of the hearing of Bullfrog, {\i0}
+Dialogue: 0,0:01:15.67,0:01:18.34,Default,,0,0,0,,{\an8}{\i1}Dolph Laserhawk's partner in crime. {\i0}
+Dialogue: 0,0:01:18.42,0:01:21.05,Default,,0,0,0,,{\an8}{\i1}He's currently being held{\i0}\N{\i1}at the MegaCity 1 courthouse…{\i0}
+Dialogue: 0,0:01:21.13,0:01:22.63,Default,,0,0,0,,{\an8}Talk to the frog?
+Dialogue: 0,0:01:24.09,0:01:25.80,Default,,0,0,0,,{\an8}Oh, fuck!
+Dialogue: 0,0:01:32.26,0:01:37.68,Default,,0,0,0,,[darksynth theme music playing]
+Dialogue: 0,0:01:46.17,0:01:48.88,Default,,0,0,0,,[music ends]
+Dialogue: 0,0:01:59.88,0:02:04.30,Default,,0,0,0,,[Marcus] So, Eden is planning an attack\Nto get New Wasteland back,
+Dialogue: 0,0:02:04.38,0:02:09.51,Default,,0,0,0,,and oh, what a surprise,\Nyou are my only hope to push them back.
+Dialogue: 0,0:02:09.59,0:02:14.84,Default,,0,0,0,,You mean, the girl who betrayed\Nnot only me but also her own father?
+Dialogue: 0,0:02:14.92,0:02:17.00,Default,,0,0,0,,[laughs] Damn.
+Dialogue: 0,0:02:18.05,0:02:19.72,Default,,0,0,0,,You got some nerve, Little Sarah.
+Dialogue: 0,0:02:19.80,0:02:22.59,Default,,0,0,0,,Come on, Holloway.\NYou heard my story, right?
+Dialogue: 0,0:02:22.67,0:02:23.88,Default,,0,0,0,,I was just a kid.
+Dialogue: 0,0:02:24.38,0:02:26.42,Default,,0,0,0,,Since then,\NI've worked my way into Eden's system
+Dialogue: 0,0:02:26.51,0:02:28.34,Default,,0,0,0,,to destroy it from within.
+Dialogue: 0,0:02:28.42,0:02:31.25,Default,,0,0,0,,They've publicly framed me\Nas an enemy of the state, for God's sake.
+Dialogue: 0,0:02:31.34,0:02:34.01,Default,,0,0,0,,[Marcus] Yeah. Another betrayal.
+Dialogue: 0,0:02:34.09,0:02:37.30,Default,,0,0,0,,Those became bad habits of yours.
+Dialogue: 0,0:02:37.38,0:02:39.71,Default,,0,0,0,,Look, Holloway, we have no time for this.
+Dialogue: 0,0:02:39.80,0:02:41.22,Default,,0,0,0,,I can help you.
+Dialogue: 0,0:02:41.30,0:02:44.13,Default,,0,0,0,,I know Eden's tactics. I have Laserhawk.
+Dialogue: 0,0:02:44.21,0:02:45.59,Default,,0,0,0,,-[Marcus laughs]\N-Together--
+Dialogue: 0,0:02:45.67,0:02:48.00,Default,,0,0,0,,[Marcus] Oh, Little Sarah Fisher…
+Dialogue: 0,0:02:48.09,0:02:52.97,Default,,0,0,0,,I heard your story.\NBut it's just that. A nice little tease.
+Dialogue: 0,0:02:53.05,0:02:54.47,Default,,0,0,0,,[Sarah groans]
+Dialogue: 0,0:02:55.05,0:02:57.93,Default,,0,0,0,,Maybe I should rip your fucking head off\Nand deliver your corpse to Eden
+Dialogue: 0,0:02:58.01,0:03:00.05,Default,,0,0,0,,as a gesture of goodwill.
+Dialogue: 0,0:03:00.13,0:03:02.46,Default,,0,0,0,,Sure you could.\NWhat do you think would happen?
+Dialogue: 0,0:03:02.55,0:03:05.38,Default,,0,0,0,,I know Eden. I've done their bidding.
+Dialogue: 0,0:03:05.46,0:03:06.42,Default,,0,0,0,,[Marcus] Precisely.
+Dialogue: 0,0:03:07.88,0:03:10.67,Default,,0,0,0,,I know all too well\Nhow faithful to Eden you are.
+Dialogue: 0,0:03:10.76,0:03:15.30,Default,,0,0,0,,I felt it in my flesh for years of agony,\Nand now it's time for payback.
+Dialogue: 0,0:03:15.38,0:03:18.46,Default,,0,0,0,,It's time for you to experience firsthand
+Dialogue: 0,0:03:19.13,0:03:21.21,Default,,0,0,0,,the power of the VR facility.
+Dialogue: 0,0:03:21.30,0:03:22.13,Default,,0,0,0,,[Sarah gasps]
+Dialogue: 0,0:03:22.21,0:03:25.92,Default,,0,0,0,,[tense music playing]
+Dialogue: 0,0:03:36.96,0:03:37.96,Default,,0,0,0,,[body thuds]
+Dialogue: 0,0:03:40.34,0:03:41.26,Default,,0,0,0,,[Sarah coughs]
+Dialogue: 0,0:03:41.34,0:03:43.72,Default,,0,0,0,,[Marcus] {\i1}Welcome{\i0}\N{\i1}to the Battle of the Wasteland. {\i0}
+Dialogue: 0,0:03:43.80,0:03:45.88,Default,,0,0,0,,{\i1}You're gonna see it from my eyes. {\i0}
+Dialogue: 0,0:03:46.80,0:03:49.93,Default,,0,0,0,,{\i1}You're gonna feel what it costs{\i0}\N{\i1}to fight against Eden. {\i0}
+Dialogue: 0,0:03:52.42,0:03:53.42,Default,,0,0,0,,[music ends]
+Dialogue: 0,0:03:56.96,0:03:57.96,Default,,0,0,0,,[Dolph] Fisher?
+Dialogue: 0,0:04:00.34,0:04:01.34,Default,,0,0,0,,Fisher!
+Dialogue: 0,0:04:02.13,0:04:04.26,Default,,0,0,0,,-Where the fuck am I?\N-[seagulls squawking]
+Dialogue: 0,0:04:17.13,0:04:18.13,Default,,0,0,0,,What the…
+Dialogue: 0,0:04:33.01,0:04:35.14,Default,,0,0,0,,[tropical lounge music playing]
+Dialogue: 0,0:04:35.21,0:04:37.63,Default,,0,0,0,,[people chattering, laughing]
+Dialogue: 0,0:04:46.55,0:04:49.22,Default,,0,0,0,,[music continues]
+Dialogue: 0,0:04:50.55,0:04:53.05,Default,,0,0,0,,[bartender] Oh, you're here.\NHere's your margarita.
+Dialogue: 0,0:04:59.34,0:05:02.13,Default,,0,0,0,,[Alex] Well, you took your sweet time.
+Dialogue: 0,0:05:07.13,0:05:08.21,Default,,0,0,0,,Alex?
+Dialogue: 0,0:05:10.13,0:05:11.76,Default,,0,0,0,,{\an8}[music fades]
+Dialogue: 0,0:05:11.84,0:05:15.55,Default,,0,0,0,,{\an8}[action music playing]
+Dialogue: 0,0:05:18.96,0:05:20.67,Default,,0,0,0,,[police radio chatter]
+Dialogue: 0,0:05:22.84,0:05:25.13,Default,,0,0,0,,[people clamoring in distance]
+Dialogue: 0,0:05:25.21,0:05:27.09,Default,,0,0,0,,What the hell are you doing, Rayman?
+Dialogue: 0,0:05:28.88,0:05:30.21,Default,,0,0,0,,Oh, come on.
+Dialogue: 0,0:05:31.01,0:05:32.80,Default,,0,0,0,,[children laughing]
+Dialogue: 0,0:05:33.34,0:05:34.22,Default,,0,0,0,,[music continues]
+Dialogue: 0,0:05:34.30,0:05:36.59,Default,,0,0,0,,You have no right to do this.\NYou have to let me--
+Dialogue: 0,0:05:36.67,0:05:39.21,Default,,0,0,0,,I don't have to do shit.\NNow you sit down, and you shut your mouth.
+Dialogue: 0,0:05:39.30,0:05:40.84,Default,,0,0,0,,-[judge] Guilty.\N-[audience clamoring]
+Dialogue: 0,0:05:40.92,0:05:41.75,Default,,0,0,0,,[judge] Next.
+Dialogue: 0,0:05:47.13,0:05:50.26,Default,,0,0,0,,[music crescendos, ends]
+Dialogue: 0,0:05:50.34,0:05:51.97,Default,,0,0,0,,-[guard 1] Stop.\N-[Rayman whimpers]
+Dialogue: 0,0:05:52.05,0:05:54.88,Default,,0,0,0,,No one's allowed inside. Niji 6 orders.
+Dialogue: 0,0:05:54.96,0:05:56.59,Default,,0,0,0,,Okay. Look.
+Dialogue: 0,0:05:56.67,0:05:57.67,Default,,0,0,0,,Ta-da!
+Dialogue: 0,0:05:58.92,0:05:59.75,Default,,0,0,0,,[guard 2 scoffs]
+Dialogue: 0,0:06:00.42,0:06:02.50,Default,,0,0,0,,Officer, I got no time for this.
+Dialogue: 0,0:06:02.59,0:06:05.92,Default,,0,0,0,,I gotta wrap up an interview\Nwith that damn terrorist before 3 p. m.
+Dialogue: 0,0:06:06.01,0:06:07.26,Default,,0,0,0,,You know? The trial?
+Dialogue: 0,0:06:07.34,0:06:08.17,Default,,0,0,0,,Hello?
+Dialogue: 0,0:06:09.30,0:06:11.34,Default,,0,0,0,,I, uh… was not aware of this.
+Dialogue: 0,0:06:11.42,0:06:14.00,Default,,0,0,0,,-Okay, I gotta check with my--\N-I was just talking with Red outside.
+Dialogue: 0,0:06:14.09,0:06:15.97,Default,,0,0,0,,It was scheduled in this morning's brief.
+Dialogue: 0,0:06:16.05,0:06:17.88,Default,,0,0,0,,Board of Directors' orders, man.\N[chuckles]
+Dialogue: 0,0:06:17.96,0:06:19.79,Default,,0,0,0,,But please, please, go ahead.
+Dialogue: 0,0:06:19.88,0:06:23.38,Default,,0,0,0,,After all, Red is such a lovely,\Nunderstanding person, right?
+Dialogue: 0,0:06:24.59,0:06:25.42,Default,,0,0,0,,[guard 1] Uh…
+Dialogue: 0,0:06:25.51,0:06:28.47,Default,,0,0,0,,Okay. O-Okay, please,\NRayman, don't tell anyone.
+Dialogue: 0,0:06:29.55,0:06:30.68,Default,,0,0,0,,I got your back, dude.
+Dialogue: 0,0:06:31.46,0:06:32.75,Default,,0,0,0,,[lock clicks]
+Dialogue: 0,0:06:32.84,0:06:35.55,Default,,0,0,0,,[guard 1] Wow. Rayman is such a nice guy.
+Dialogue: 0,0:06:41.42,0:06:44.67,Default,,0,0,0,,[drone approaching]
+Dialogue: 0,0:07:11.30,0:07:12.63,Default,,0,0,0,,Dad? [panting]
+Dialogue: 0,0:07:21.09,0:07:21.92,Default,,0,0,0,,Dad!
+Dialogue: 0,0:07:26.80,0:07:29.34,Default,,0,0,0,,[Sarah panting]
+Dialogue: 0,0:07:29.42,0:07:32.67,Default,,0,0,0,,[heartbeat thumping]
+Dialogue: 0,0:07:36.09,0:07:37.84,Default,,0,0,0,,No!
+Dialogue: 0,0:07:41.67,0:07:43.17,Default,,0,0,0,,No!
+Dialogue: 0,0:07:51.01,0:07:52.51,Default,,0,0,0,,Dad! [screams]
+Dialogue: 0,0:07:53.09,0:07:53.97,Default,,0,0,0,,Dad!
+Dialogue: 0,0:07:55.76,0:07:56.59,Default,,0,0,0,,Please don't.
+Dialogue: 0,0:08:08.05,0:08:10.43,Default,,0,0,0,,[suspenseful music playing]
+Dialogue: 0,0:08:15.92,0:08:17.84,Default,,0,0,0,,[music intensifying]
+Dialogue: 0,0:08:20.21,0:08:21.63,Default,,0,0,0,,-[music stops]\N-[Bullfrog slurping]
+Dialogue: 0,0:08:21.71,0:08:24.75,Default,,0,0,0,,[exhales] That was good.\NWant some? Uh, uh… Wait.
+Dialogue: 0,0:08:25.26,0:08:26.93,Default,,0,0,0,,Tropical or orange?
+Dialogue: 0,0:08:28.13,0:08:29.26,Default,,0,0,0,,[Rayman clears throat]
+Dialogue: 0,0:08:30.71,0:08:34.29,Default,,0,0,0,,Okay, um… I received\Nthis weird message this morning, uh…
+Dialogue: 0,0:08:34.38,0:08:38.21,Default,,0,0,0,,"If you wanna know the truth,\Ntalk to the frog. " Who sent it?
+Dialogue: 0,0:08:38.30,0:08:39.51,Default,,0,0,0,,Was it you? What does it mean?
+Dialogue: 0,0:08:39.59,0:08:41.22,Default,,0,0,0,,Well, uh, no, not at all.
+Dialogue: 0,0:08:41.30,0:08:44.30,Default,,0,0,0,,But I don't have much to do here,\Nso we can chat if you like.
+Dialogue: 0,0:08:44.38,0:08:47.01,Default,,0,0,0,,Even if it's with Eden's\Nfavorite poster boy.
+Dialogue: 0,0:08:47.63,0:08:49.46,Default,,0,0,0,,I used to watch you\Nas a tadpole, you know?
+Dialogue: 0,0:08:49.55,0:08:51.22,Default,,0,0,0,,Okay. You gotta know something.
+Dialogue: 0,0:08:51.30,0:08:53.97,Default,,0,0,0,,I mean, yes, that day on TV,\NI may have crossed the line,
+Dialogue: 0,0:08:54.05,0:08:57.30,Default,,0,0,0,,I went off script for one second,\Nbut firing me?
+Dialogue: 0,0:08:57.38,0:08:59.05,Default,,0,0,0,,It can't just end like that.
+Dialogue: 0,0:08:59.13,0:09:00.96,Default,,0,0,0,,There must be something\Nyou could do about it.
+Dialogue: 0,0:09:01.05,0:09:02.51,Default,,0,0,0,,It's not fair!
+Dialogue: 0,0:09:03.71,0:09:05.67,Default,,0,0,0,,Oh. Not fair. Right.
+Dialogue: 0,0:09:06.51,0:09:07.72,Default,,0,0,0,,That's what crossed my mind
+Dialogue: 0,0:09:07.80,0:09:10.68,Default,,0,0,0,,when your police force\Nshot my friend Pey'j last night.
+Dialogue: 0,0:09:10.76,0:09:13.80,Default,,0,0,0,,Well, I mean, you're a terrorist\Nafter all. What did you expect?
+Dialogue: 0,0:09:13.88,0:09:15.80,Default,,0,0,0,,[chuckles] Right back at you, friend.
+Dialogue: 0,0:09:15.88,0:09:19.30,Default,,0,0,0,,What do you expect\Nvisiting a dirty terrorist?
+Dialogue: 0,0:09:19.38,0:09:20.21,Default,,0,0,0,,Right.
+Dialogue: 0,0:09:21.38,0:09:23.30,Default,,0,0,0,,This was a mistake. I should go.
+Dialogue: 0,0:09:25.42,0:09:27.46,Default,,0,0,0,,[Bullfrog] You were right to be upset.
+Dialogue: 0,0:09:28.46,0:09:30.38,Default,,0,0,0,,I watched you that day.
+Dialogue: 0,0:09:30.46,0:09:34.67,Default,,0,0,0,,Between all those lies you were spewing\Nabout us, about everything,
+Dialogue: 0,0:09:34.76,0:09:36.55,Default,,0,0,0,,there was this one true moment.
+Dialogue: 0,0:09:36.63,0:09:38.76,Default,,0,0,0,,And they are punishing you\Nfor this, right?
+Dialogue: 0,0:09:40.63,0:09:41.46,Default,,0,0,0,,So…
+Dialogue: 0,0:09:42.51,0:09:44.18,Default,,0,0,0,,Tropical or orange?
+Dialogue: 0,0:09:45.38,0:09:49.30,Default,,0,0,0,,{\an8}[tropical lounge music resumes]
+Dialogue: 0,0:09:51.34,0:09:52.34,Default,,0,0,0,,{\an8}[Dolph] You're dead.
+Dialogue: 0,0:09:54.34,0:09:55.30,Default,,0,0,0,,I… I killed you.
+Dialogue: 0,0:09:55.38,0:09:57.84,Default,,0,0,0,,Well, that's kinda the beauty\Nof this place.
+Dialogue: 0,0:09:57.92,0:10:00.75,Default,,0,0,0,,The sky is always blue,\Nuntil you don't want it to be.
+Dialogue: 0,0:10:00.84,0:10:04.47,Default,,0,0,0,,They only serve margaritas\Nwith Mexican limes. That's a plus.
+Dialogue: 0,0:10:04.55,0:10:09.26,Default,,0,0,0,,Oh, and also, death is only an option.
+Dialogue: 0,0:10:10.67,0:10:12.09,Default,,0,0,0,,For fuck's sake.
+Dialogue: 0,0:10:13.30,0:10:14.34,Default,,0,0,0,,This isn't real.
+Dialogue: 0,0:10:14.42,0:10:15.59,Default,,0,0,0,,[Marcus] Absolutely.
+Dialogue: 0,0:10:16.09,0:10:18.26,Default,,0,0,0,,-[low booming echoes]\N-[music stops]
+Dialogue: 0,0:10:21.42,0:10:24.09,Default,,0,0,0,,Welcome to your dream, Laserhawk.
+Dialogue: 0,0:10:24.17,0:10:28.80,Default,,0,0,0,,[melancholic music playing]
+Dialogue: 0,0:10:28.88,0:10:29.88,Default,,0,0,0,,My dream?
+Dialogue: 0,0:10:36.80,0:10:38.68,Default,,0,0,0,,Is this your idea of a bribe?
+Dialogue: 0,0:10:39.71,0:10:42.17,Default,,0,0,0,,This is not my idea, Laserhawk.
+Dialogue: 0,0:10:42.26,0:10:45.80,Default,,0,0,0,,The VR is only giving you\Nwhat you deeply desire.
+Dialogue: 0,0:10:45.88,0:10:51.21,Default,,0,0,0,,A life free from your cycle\Nof anger, suffering, and revenge.
+Dialogue: 0,0:10:51.30,0:10:54.43,Default,,0,0,0,,A peaceful life. No one to betray.
+Dialogue: 0,0:10:55.92,0:10:57.38,Default,,0,0,0,,[volleyball thudding]
+Dialogue: 0,0:11:00.80,0:11:01.93,Default,,0,0,0,,Hey, guys.
+Dialogue: 0,0:11:02.01,0:11:04.55,Default,,0,0,0,,Wanna play? We're two players short.
+Dialogue: 0,0:11:04.63,0:11:06.71,Default,,0,0,0,,-[Alex] Yes. Perfect.\N-[Dolph] Jade.
+Dialogue: 0,0:11:07.42,0:11:08.55,Default,,0,0,0,,[Alex] Dolph?
+Dialogue: 0,0:11:08.63,0:11:11.01,Default,,0,0,0,,You coming? I'm gonna kick your ass.
+Dialogue: 0,0:11:11.80,0:11:13.01,Default,,0,0,0,,Oh, come on, babe.
+Dialogue: 0,0:11:13.09,0:11:15.84,Default,,0,0,0,,Yeah, come on.\NWhen was the last time you had fun?
+Dialogue: 0,0:11:15.92,0:11:17.09,Default,,0,0,0,,[Marcus] They're right.
+Dialogue: 0,0:11:19.38,0:11:21.26,Default,,0,0,0,,I think you deserve a little break.
+Dialogue: 0,0:11:27.76,0:11:28.76,Default,,0,0,0,,[Dolph sighs]
+Dialogue: 0,0:11:31.59,0:11:32.51,Default,,0,0,0,,{\an8}Goddamn it.
+Dialogue: 0,0:11:36.76,0:11:38.18,Default,,0,0,0,,[Rayman slurping]
+Dialogue: 0,0:11:39.05,0:11:40.30,Default,,0,0,0,,[exhales]
+Dialogue: 0,0:11:41.46,0:11:43.96,Default,,0,0,0,,When… when I was your age,
+Dialogue: 0,0:11:44.05,0:11:47.18,Default,,0,0,0,,I thought a scholarship\Nwas going to change everything.
+Dialogue: 0,0:11:48.09,0:11:52.01,Default,,0,0,0,,[chuckles] Funny what we believe\Nwhen we don't know any better.
+Dialogue: 0,0:11:52.09,0:11:54.47,Default,,0,0,0,,{\i1}I actually believed{\i0}\N{\i1}a diploma could bridge the gap{\i0}
+Dialogue: 0,0:11:54.55,0:11:57.59,Default,,0,0,0,,{\i1}between what they were born with{\i0}\N{\i1}and what I was. {\i0}
+Dialogue: 0,0:11:58.13,0:12:02.46,Default,,0,0,0,,{\i1}The truth is, once a filthy alien, {\i0}\N{\i1}always a filthy alien, I guess. {\i0}
+Dialogue: 0,0:12:02.55,0:12:06.88,Default,,0,0,0,,{\i1}Until Eden rose from the ashes{\i0}\N{\i1}of what came before, promising a new way--{\i0}
+Dialogue: 0,0:12:06.96,0:12:07.92,Default,,0,0,0,,[Bullfrog slurping]
+Dialogue: 0,0:12:08.01,0:12:12.01,Default,,0,0,0,,[sighs] You really don't have to sell\NEden's propaganda anymore, sir.
+Dialogue: 0,0:12:12.09,0:12:13.38,Default,,0,0,0,,Especially not to me.
+Dialogue: 0,0:12:13.46,0:12:15.42,Default,,0,0,0,,I'm not selling you anything.
+Dialogue: 0,0:12:15.51,0:12:18.01,Default,,0,0,0,,I wouldn't be where I am today\Nif it wasn't for Eden.
+Dialogue: 0,0:12:18.09,0:12:21.59,Default,,0,0,0,,Without them, I'm nothing!\NThey saved my life!
+Dialogue: 0,0:12:23.21,0:12:25.09,Default,,0,0,0,,You stood up for yourself, sir,
+Dialogue: 0,0:12:25.17,0:12:28.96,Default,,0,0,0,,and Eden cast you out for it,\Nlike the rest of us.
+Dialogue: 0,0:12:29.05,0:12:31.22,Default,,0,0,0,,How long before they call {\i1}you {\i0}a terrorist?
+Dialogue: 0,0:12:31.30,0:12:33.18,Default,,0,0,0,,I'm no terrorist!
+Dialogue: 0,0:12:33.26,0:12:35.34,Default,,0,0,0,,Why would Eden do something like that?
+Dialogue: 0,0:12:35.42,0:12:39.34,Default,,0,0,0,,{\an8}[sighs] Must be nice\Nliving in your own bubble.
+Dialogue: 0,0:12:40.01,0:12:41.72,Default,,0,0,0,,{\an8}Oh. Talking about bubbles.
+Dialogue: 0,0:12:41.80,0:12:44.47,Default,,0,0,0,,{\an8}I think I understand now\Nwhat you're looking for, sir.
+Dialogue: 0,0:12:44.55,0:12:45.38,Default,,0,0,0,,Really?
+Dialogue: 0,0:12:45.46,0:12:47.67,Default,,0,0,0,,And I'm afraid you're not gonna like it.
+Dialogue: 0,0:12:47.76,0:12:49.18,Default,,0,0,0,,[mysterious music playing]
+Dialogue: 0,0:12:51.88,0:12:53.80,Default,,0,0,0,,[Bullfrog retches]
+Dialogue: 0,0:12:55.38,0:12:56.38,Default,,0,0,0,,What?
+Dialogue: 0,0:12:58.42,0:13:01.55,Default,,0,0,0,,[Rayman in bubble]\N{\i1}Another beautiful day in Eden. {\i0}
+Dialogue: 0,0:13:01.63,0:13:06.46,Default,,0,0,0,,{\i1}Thanks to Universal Basic Income, {\i0}\N{\i1}poverty has now dropped to 1%!{\i0}
+Dialogue: 0,0:13:06.55,0:13:07.63,Default,,0,0,0,,Oh my God.
+Dialogue: 0,0:13:07.71,0:13:09.88,Default,,0,0,0,,[talk-show guest] {\i1}This is a state{\i0}\N{\i1}of mass surveillance, {\i0}
+Dialogue: 0,0:13:09.96,0:13:12.21,Default,,0,0,0,,{\i1}and if we don't walk the line, {\i0}\N{\i1}we are silenced. {\i0}
+Dialogue: 0,0:13:12.30,0:13:14.93,Default,,0,0,0,,{\i1}Whoa. {\i0}[chuckles] {\i1}Is he always so dramatic?{\i0}
+Dialogue: 0,0:13:15.01,0:13:18.76,Default,,0,0,0,,{\i1}Citizens, you can sleep tight{\i0}\N{\i1}because Eden's police force won't. {\i0}
+Dialogue: 0,0:13:18.84,0:13:20.47,Default,,0,0,0,,There's… There's no way.
+Dialogue: 0,0:13:20.55,0:13:22.18,Default,,0,0,0,,[children] {\i1}I'm a Rayman Kid!{\i0}
+Dialogue: 0,0:13:22.26,0:13:23.43,Default,,0,0,0,,[Rayman laughs nervously]
+Dialogue: 0,0:13:24.26,0:13:25.26,Default,,0,0,0,,No.
+Dialogue: 0,0:13:26.01,0:13:27.22,Default,,0,0,0,,But they're little kids.
+Dialogue: 0,0:13:27.30,0:13:31.22,Default,,0,0,0,,[Rayman in bubble] {\i1}Eden is a safe place{\i0}\N{\i1}for everyone, humans and hybrids alike. {\i0}
+Dialogue: 0,0:13:31.30,0:13:32.18,Default,,0,0,0,,[Rayman] No!
+Dialogue: 0,0:13:32.26,0:13:34.84,Default,,0,0,0,,[activist] {\i1}Time will come{\i0}\N{\i1}when Rayman has to answer for what he did. {\i0}
+Dialogue: 0,0:13:34.92,0:13:38.13,Default,,0,0,0,,{\i1}The people will be the judge, {\i0}\N{\i1}jury, and executioner. {\i0}
+Dialogue: 0,0:13:38.21,0:13:41.04,Default,,0,0,0,,{\an8}[Rayman retches, coughing]
+Dialogue: 0,0:13:43.80,0:13:47.01,Default,,0,0,0,,Wh-What have I done? I'm a monster!
+Dialogue: 0,0:13:47.09,0:13:50.34,Default,,0,0,0,,People will believe anything\Nwhen the truth is too hard to bear.
+Dialogue: 0,0:13:51.05,0:13:54.34,Default,,0,0,0,,Eden needed a friendly face\Nto deliver their propaganda.
+Dialogue: 0,0:13:55.05,0:13:57.72,Default,,0,0,0,,They… they used me?
+Dialogue: 0,0:13:57.80,0:14:00.59,Default,,0,0,0,,They lied to protect their interest.
+Dialogue: 0,0:14:00.67,0:14:03.92,Default,,0,0,0,,If anyone protests, they silence them.
+Dialogue: 0,0:14:04.01,0:14:07.34,Default,,0,0,0,,You… you should be careful, {\i1}mon ami{\i0}.
+Dialogue: 0,0:14:07.42,0:14:08.30,Default,,0,0,0,,[Rayman] Careful?
+Dialogue: 0,0:14:08.38,0:14:10.71,Default,,0,0,0,,Why? Am I in danger?
+Dialogue: 0,0:14:10.80,0:14:11.88,Default,,0,0,0,,-[door opens]\N-[Rayman gasps]
+Dialogue: 0,0:14:11.96,0:14:14.96,Default,,0,0,0,,[Red] Well, well, well.\NWhat do we have here?
+Dialogue: 0,0:14:16.84,0:14:19.26,Default,,0,0,0,,I've been lookin' everywhere for you.
+Dialogue: 0,0:14:19.84,0:14:22.01,Default,,0,0,0,,You filthy alien scum.
+Dialogue: 0,0:14:22.09,0:14:23.17,Default,,0,0,0,,[Rayman yells]
+Dialogue: 0,0:14:23.26,0:14:24.80,Default,,0,0,0,,-[punch lands]\N-[Rayman groans]
+Dialogue: 0,0:14:24.88,0:14:26.38,Default,,0,0,0,,[coughing]
+Dialogue: 0,0:14:26.46,0:14:27.71,Default,,0,0,0,,[Red] Stay down!
+Dialogue: 0,0:14:27.80,0:14:30.43,Default,,0,0,0,,[Rayman sobbing, groaning]
+Dialogue: 0,0:14:31.30,0:14:32.55,Default,,0,0,0,,You coward.
+Dialogue: 0,0:14:32.63,0:14:33.84,Default,,0,0,0,,[Red] Shut the fuck up.
+Dialogue: 0,0:14:33.92,0:14:36.30,Default,,0,0,0,,Now get your ass moving.\NWe're taking you to court.
+Dialogue: 0,0:14:36.38,0:14:38.84,Default,,0,0,0,,History is kind to the just.
+Dialogue: 0,0:14:38.92,0:14:41.96,Default,,0,0,0,,[Red] Well, we'll just see\Nabout that, won't we?
+Dialogue: 0,0:14:42.05,0:14:43.05,Default,,0,0,0,,[door closes]
+Dialogue: 0,0:14:43.84,0:14:44.72,Default,,0,0,0,,[Red] Shit!
+Dialogue: 0,0:14:44.80,0:14:47.72,Default,,0,0,0,,-[footsteps running]\N-[Red panting]
+Dialogue: 0,0:14:47.80,0:14:50.09,Default,,0,0,0,,-[people chattering]\N-[Red] Where the hell is he?
+Dialogue: 0,0:14:52.01,0:14:54.80,Default,,0,0,0,,Fuck! [echoing]
+Dialogue: 0,0:14:56.05,0:14:58.76,Default,,0,0,0,,{\an8}[crickets chirping]
+Dialogue: 0,0:14:58.84,0:15:03.38,Default,,0,0,0,,{\an8}[melancholic music resumes]
+Dialogue: 0,0:15:03.46,0:15:04.34,Default,,0,0,0,,[Dolph chuckles]
+Dialogue: 0,0:15:05.13,0:15:06.51,Default,,0,0,0,,I've missed this.
+Dialogue: 0,0:15:07.05,0:15:09.18,Default,,0,0,0,,Yeah. Me too.
+Dialogue: 0,0:15:10.92,0:15:11.92,Default,,0,0,0,,You know, this…
+Dialogue: 0,0:15:13.51,0:15:14.89,Default,,0,0,0,,this is all I ever wanted.
+Dialogue: 0,0:15:16.76,0:15:20.64,Default,,0,0,0,,I just wanted you, us, like this.
+Dialogue: 0,0:15:23.42,0:15:27.80,Default,,0,0,0,,-But then you went and fucked it all up.\N-[sighs] I know. I'm sorry.
+Dialogue: 0,0:15:30.17,0:15:32.09,Default,,0,0,0,,I was so furious.
+Dialogue: 0,0:15:33.46,0:15:36.29,Default,,0,0,0,,I thought that killing you\Nwould make it all better, but…
+Dialogue: 0,0:15:36.38,0:15:37.38,Default,,0,0,0,,it didn't.
+Dialogue: 0,0:15:38.76,0:15:39.80,Default,,0,0,0,,Quite the opposite.
+Dialogue: 0,0:15:42.67,0:15:44.50,Default,,0,0,0,,I guess I should've listened to him.
+Dialogue: 0,0:15:45.84,0:15:46.67,Default,,0,0,0,,Whom?
+Dialogue: 0,0:15:50.05,0:15:53.47,Default,,0,0,0,,The most ridiculous assassin\NI have ever met in my life.
+Dialogue: 0,0:15:56.46,0:15:57.67,Default,,0,0,0,,Also the kindest.
+Dialogue: 0,0:15:58.17,0:15:59.92,Default,,0,0,0,,[waves crashing]
+Dialogue: 0,0:16:00.01,0:16:03.68,Default,,0,0,0,,[Dolph] "Be wary of the path\Nof vengeance, " he said.
+Dialogue: 0,0:16:04.30,0:16:06.34,Default,,0,0,0,,Hmm. Wise words.
+Dialogue: 0,0:16:07.05,0:16:08.18,Default,,0,0,0,,And where is he now?
+Dialogue: 0,0:16:11.21,0:16:12.04,Default,,0,0,0,,I don't know.
+Dialogue: 0,0:16:13.84,0:16:15.88,Default,,0,0,0,,I just assumed that he was…
+Dialogue: 0,0:16:16.71,0:16:19.00,Default,,0,0,0,,Dead? Hmm. Maybe.
+Dialogue: 0,0:16:19.84,0:16:22.51,Default,,0,0,0,,Or maybe that frog needs you.
+Dialogue: 0,0:16:24.67,0:16:25.50,Default,,0,0,0,,[Dolph] I…
+Dialogue: 0,0:16:28.92,0:16:31.05,Default,,0,0,0,,[music continues]
+Dialogue: 0,0:16:31.80,0:16:33.43,Default,,0,0,0,,I need to get back to MegaCity.
+Dialogue: 0,0:16:34.34,0:16:36.05,Default,,0,0,0,,[Marcus] And leave all this?
+Dialogue: 0,0:16:38.26,0:16:40.80,Default,,0,0,0,,I thought there was nothing\Nfor you out there.
+Dialogue: 0,0:16:43.01,0:16:43.84,Default,,0,0,0,,[Dolph] Yeah.
+Dialogue: 0,0:16:44.71,0:16:46.50,Default,,0,0,0,,There's not much for me out there.
+Dialogue: 0,0:16:47.42,0:16:49.00,Default,,0,0,0,,But this isn't about me.
+Dialogue: 0,0:16:50.80,0:16:52.55,Default,,0,0,0,,I left a man behind.
+Dialogue: 0,0:16:54.13,0:16:55.26,Default,,0,0,0,,[Marcus chuckles]
+Dialogue: 0,0:16:55.34,0:16:59.26,Default,,0,0,0,,[laughing]
+Dialogue: 0,0:16:59.34,0:17:01.01,Default,,0,0,0,,Oh, Laserhawk.
+Dialogue: 0,0:17:02.67,0:17:04.05,Default,,0,0,0,,You sound just like him.
+Dialogue: 0,0:17:05.01,0:17:06.93,Default,,0,0,0,,That good old Sam Fisher.
+Dialogue: 0,0:17:07.01,0:17:10.05,Default,,0,0,0,,He always had faith in people, you know.
+Dialogue: 0,0:17:10.13,0:17:12.34,Default,,0,0,0,,Hmm. Even in his psychotic daughter.
+Dialogue: 0,0:17:13.51,0:17:15.72,Default,,0,0,0,,You know,\NI used to think like you, Holloway.
+Dialogue: 0,0:17:18.51,0:17:20.43,Default,,0,0,0,,But we all have our cross to bear.
+Dialogue: 0,0:17:21.76,0:17:23.51,Default,,0,0,0,,And Sarah Fisher had hers too.
+Dialogue: 0,0:17:25.46,0:17:27.21,Default,,0,0,0,,She may have put a bomb in my head,
+Dialogue: 0,0:17:27.30,0:17:31.05,Default,,0,0,0,,but at the end of the day,\NI think she's all right.
+Dialogue: 0,0:17:36.09,0:17:39.88,Default,,0,0,0,,Well, you have a long journey\Nahead of you, Laserhawk.
+Dialogue: 0,0:17:40.88,0:17:43.09,Default,,0,0,0,,I hope you'll find\Nwhat you're looking for.
+Dialogue: 0,0:17:45.59,0:17:47.05,Default,,0,0,0,,One step at a time.
+Dialogue: 0,0:17:48.51,0:17:49.34,Default,,0,0,0,,Right.
+Dialogue: 0,0:17:51.42,0:17:53.17,Default,,0,0,0,,One step at a time.
+Dialogue: 0,0:17:58.55,0:18:01.05,Default,,0,0,0,,[Dolph breathing heavily]
+Dialogue: 0,0:18:01.13,0:18:04.01,Default,,0,0,0,,[music continues]
+Dialogue: 0,0:18:20.59,0:18:22.38,Default,,0,0,0,,Good luck, Fisher.
+Dialogue: 0,0:18:22.46,0:18:23.96,Default,,0,0,0,,[music fades]
+Dialogue: 0,0:18:41.01,0:18:42.93,Default,,0,0,0,,[baby crying in distance]
+Dialogue: 0,0:18:50.88,0:18:56.63,Default,,0,0,0,,[Sarah groaning]
+Dialogue: 0,0:19:02.13,0:19:02.96,Default,,0,0,0,,[coughs]
+Dialogue: 0,0:19:06.21,0:19:07.75,Default,,0,0,0,,This isn't real.
+Dialogue: 0,0:19:08.67,0:19:10.63,Default,,0,0,0,,-This--\N-Yes. This is what happened.
+Dialogue: 0,0:19:10.71,0:19:12.63,Default,,0,0,0,,It's the reality we created.
+Dialogue: 0,0:19:14.80,0:19:16.22,Default,,0,0,0,,So, Sarah,
+Dialogue: 0,0:19:16.96,0:19:19.38,Default,,0,0,0,,what is it you really wanted coming here?
+Dialogue: 0,0:19:20.63,0:19:22.51,Default,,0,0,0,,Tell me, and I'll make this quick.
+Dialogue: 0,0:19:22.59,0:19:24.05,Default,,0,0,0,,I told you the truth!
+Dialogue: 0,0:19:24.13,0:19:26.96,Default,,0,0,0,,Lies! I don't believe you.
+Dialogue: 0,0:19:27.88,0:19:29.01,Default,,0,0,0,,Of course you don't.
+Dialogue: 0,0:19:30.38,0:19:31.55,Default,,0,0,0,,I guess you never will.
+Dialogue: 0,0:19:33.21,0:19:36.21,Default,,0,0,0,,So now you can torture me.\NYou can kill me.
+Dialogue: 0,0:19:37.01,0:19:39.22,Default,,0,0,0,,It's all right. I deserve it.
+Dialogue: 0,0:19:41.13,0:19:43.30,Default,,0,0,0,,But, please, believe me when I say…
+Dialogue: 0,0:19:45.46,0:19:47.63,Default,,0,0,0,,I am sorry for what I did to you.
+Dialogue: 0,0:19:53.38,0:19:54.38,Default,,0,0,0,,I'm sorry.
+Dialogue: 0,0:20:03.55,0:20:04.76,Default,,0,0,0,,[inhales deeply]
+Dialogue: 0,0:20:12.46,0:20:15.92,Default,,0,0,0,,[Marcus] Well, well, well.\NLittle Sarah Fisher.
+Dialogue: 0,0:20:16.63,0:20:19.46,Default,,0,0,0,,I was looking forward\Nto watching you suffer
+Dialogue: 0,0:20:19.55,0:20:23.51,Default,,0,0,0,,in the same way\Nme and your father suffered because of you
+Dialogue: 0,0:20:23.59,0:20:26.63,Default,,0,0,0,,until I got tired of it\Nand put a bullet in your head.
+Dialogue: 0,0:20:31.21,0:20:32.29,Default,,0,0,0,,[button clicks]
+Dialogue: 0,0:20:32.92,0:20:34.84,Default,,0,0,0,,[Sarah grunts, groans]
+Dialogue: 0,0:20:38.92,0:20:40.42,Default,,0,0,0,,Why did you change your mind?
+Dialogue: 0,0:20:40.51,0:20:44.51,Default,,0,0,0,,Well, let's say that a certain\Ncyber soldier vouched for you
+Dialogue: 0,0:20:44.59,0:20:50.30,Default,,0,0,0,,and made me realize\Nthat maybe people {\i1}can {\i0}change.
+Dialogue: 0,0:20:51.51,0:20:53.47,Default,,0,0,0,,-Laserhawk?\N-[Marcus] Yeah.
+Dialogue: 0,0:20:54.30,0:20:58.47,Default,,0,0,0,,He's on his way to MegaCity\Nto save his frog, I believe.
+Dialogue: 0,0:20:58.55,0:20:59.63,Default,,0,0,0,,A good man.
+Dialogue: 0,0:21:00.71,0:21:01.88,Default,,0,0,0,,Yeah.
+Dialogue: 0,0:21:01.96,0:21:06.04,Default,,0,0,0,,Little Sarah,\Nif you are finally telling the truth,
+Dialogue: 0,0:21:06.13,0:21:10.30,Default,,0,0,0,,if Eden's forces are on their way\Nto take back the VR facility,
+Dialogue: 0,0:21:11.96,0:21:13.54,Default,,0,0,0,,I guess we got work to do.
+Dialogue: 0,0:21:19.13,0:21:20.63,Default,,0,0,0,,Yeah. You're right.
+Dialogue: 0,0:21:22.71,0:21:24.75,Default,,0,0,0,,I've got unfinished business here.
+Dialogue: 0,0:21:25.76,0:21:27.09,Default,,0,0,0,,[Marcus] Huh? What the…
+Dialogue: 0,0:21:29.01,0:21:30.43,Default,,0,0,0,,A virus?!
+Dialogue: 0,0:21:31.26,0:21:32.22,Default,,0,0,0,,You bitch!
+Dialogue: 0,0:21:32.30,0:21:34.84,Default,,0,0,0,,[tense darksynth music playing]
+Dialogue: 0,0:21:34.92,0:21:36.00,Default,,0,0,0,,[Marcus screams]
+Dialogue: 0,0:21:38.21,0:21:40.88,Default,,0,0,0,,[Sarah laughs]
+Dialogue: 0,0:21:40.96,0:21:42.34,Default,,0,0,0,,{\an8}Really, Holloway,
+Dialogue: 0,0:21:42.42,0:21:46.30,Default,,0,0,0,,{\an8}you should be more careful\Nabout who you plug into your precious VR.
+Dialogue: 0,0:21:46.38,0:21:48.05,Default,,0,0,0,,You know what they say.
+Dialogue: 0,0:21:48.13,0:21:50.42,Default,,0,0,0,,Fool you once, shame on me.
+Dialogue: 0,0:21:50.96,0:21:53.42,Default,,0,0,0,,Fool you twice, shame on you.
+Dialogue: 0,0:21:53.51,0:21:55.43,Default,,0,0,0,,[music continues]
